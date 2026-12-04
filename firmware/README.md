@@ -36,6 +36,10 @@ Compilation vérifiée pour l'ATmega2560 (avr-gcc 7.3, cœur Arduino AVR) : 31 2
 
 `ppm_test/ppm_test.ino` sert à vérifier la radio sans MultiWii (séance 3) : il lit le signal PPM du R8EF sur la broche 19 et affiche les 8 voies dans le Moniteur série à 115200 bauds (environ 1000 à 2000 µs). Après le test, retéléverser `MultiWii.ino`.
 
+## Test des moteurs (`test_moteurs/`)
+
+`test_moteurs/test_moteurs.ino` vérifie chaque moteur sans MultiWii, **hélices retirées** : il arme les ESC à 1000 µs, puis dans le Moniteur série à 115200 bauds la touche 1, 2, 3 ou 4 fait tourner le moteur correspondant à 1100 µs et 0 arrête tout. Après le test, retéléverser `MultiWii.ino`.
+
 ## Câblage prévu
 
 | Élément | Broche Mega |
